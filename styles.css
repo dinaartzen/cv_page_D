@@ -1,0 +1,94 @@
+body {
+    /* background-color: #e5ccf5  */
+    font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;}
+
+.header {
+    text-align: center;
+}
+.avatar {
+  width: 300px;
+  height: 300px;
+}
+.header_title {
+    font-size: 28px;
+}
+.header_subtitle {
+    font-size: 20px;
+    color: rgb(31, 21, 168);
+}
+main {
+    border: 1px solid rgb(65, 53, 173);
+    text-align: center;
+}
+.skills ol {
+    list-style: none;
+}
+.separator {
+width: 50%;
+height: 3px;
+background-color: rgb(236, 83, 213);
+}
+
+.video iframe {
+    width: 800px;
+    height: 490px;
+    border: none;
+}
+
+.hobbies ul {
+    list-style: none;
+}
+.ed_table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.ed_table th,
+.ed_table td {
+    border: 1px solid rgb(14, 8, 75);
+    padding: 10px;
+}
+
+.ed_table th    {
+    background-color: rgb(181, 176, 243);
+    font: bold 16px Arial, sans-serif;
+}
+
+.ed_table td {
+    font: 14px Arial, sans-serif;
+}
+
+.quote {
+    font-size: 32px;
+    color: rgb(47, 77, 168);
+}
+
+.form {
+    width: 600px;
+    margin: 0 auto;
+}
+
+
+.form_control {
+    width: 100%;
+}
+
+.control--text {
+    width: 70%;
+}
+
+.form_submit {
+  display: block;
+  margin: 0 auto;
+}
+
+footer {
+    height: 100px;
+    text-align: center;
+    background-color: rgb(230, 230, 243);
+}
+
+.contacts_link {
+    text-decoration:none;
+    color: black;
+}
