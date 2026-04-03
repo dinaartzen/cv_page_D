@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <link rel="stylesheet" href="styles.css" />
-    <title>CV page</title>
+    <title> My CV page</title>
   </head>
   <body>
     <header class="header">
@@ -14,7 +14,7 @@
     </header>
     <main>
       <section class="skills">
-        <h3>Skills</h3>
+        <h3> MySkills</h3>
         <details>
           <summary>Skills list:</summary>
           <ol>
@@ -46,133 +46,93 @@
         <img src="https://placehold.co/250x250" alt="placeholder image" />
       </section>
 
-      <hr class="separator" />
+      <hr class="separator">
 
       <section class="video">
-        <iframe
-          width="478"
-          height="274"
-          src="https://www.youtube.com/embed/N-Fa1tm3oz0"
-          title="24. Frontender[1.0] CV Page. Вёрстка первой страницы HTML, CSS"
-          allow="
-            accelerometer;
-            autoplay;
-            clipboard-write;
-            encrypted-media;
-            gyroscope;
-            picture-in-picture;
-            web-share;
-          "
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-        ></iframe>
+        <iframe width="478" height="274" src="https://www.youtube.com/embed/N-Fa1tm3oz0" title="24. Frontender[1.0] CV Page. Вёрстка первой страницы HTML, CSS" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </section>
 
       <section class="hobbies">
         <h4>My hobbies</h4>
         <details>
-          <summary>Hobbies</summary>
-          <ul>
-            <li>Traveling</li>
-            <li>Cooking</li>
-            <li>Photography</li>
-            <li>Reading</li>
-            <li>Hiking</li>
-          </ul>
+            <summary>Hobbies</summary>
+            <ul>
+                <li>Traveling</li>
+                <li>Cooking</li>
+                <li>Photography</li>
+                <li>Reading</li>
+                <li>Hiking</li>
+            </ul>
         </details>
       </section>
 
-      <hr class="separator" />
+      <hr class="separator">
 
       <section class="education">
         <h4>Education</h4>
         <table class="ed_table">
-          <thead>
-            <tr>
-              <th>School/University</th>
-              <th>Profession</th>
-              <th>Year</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>IT School 1</td>
-              <td>Angular Dev</td>
-              <td>2019</td>
-            </tr>
-          </tbody>
-          <tfoot>
-            <tr>
-              <td>IT School 2</td>
-              <td>React Dev</td>
-              <td>2020</td>
-            </tr>
-          </tfoot>
+            <thead>
+                <tr>
+                    <th>School/University</th>
+                    <th>Profession</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>IT School 1</td>
+                    <td>Angular Dev</td>
+                    <td>2019</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>IT School 2</td>
+                    <td>React Dev</td>
+                    <td>2020</td>
+                </tr>
+              </tfoot>
         </table>
       </section>
 
       <section class="quote">
-        <blockquote>Действия - единственный путь к успеху</blockquote>
+        <blockquote>
+          Действия - единственный путь к успеху
+        </blockquote>
       </section>
 
       <section class="ineraction">
         <form action="https://ya.ru" method="get" class="form" target="_blank">
           <fieldset>
-            <legend>Required fields:</legend>
+          <legend>Required fields:</legend>
 
             <label for="firstname-id">First Name:</label>
-            <input
-              type="text"
-              name="firstname"
-              id="firstname-id"
-              required
-              class="form_control"
-              placeholder="First Name"
-            />
+            <input type="text" name="firstname" id="firstname-id" required class="form_control" placeholder="First Name">
 
             <label for="lastname-id">Last Name:</label>
-            <input
-              type="text"
-              name="lastname"
-              id="lastname-id"
-              required
-              class="form_control"
-              placeholder="Last Name"
-            />
+            <input type="text" name="lastname" id="lastname-id" required class="form_control" placeholder="Last Name">
 
             <label for="email-id">E-mail:</label>
-            <input
-              type="email"
-              name="email"
-              id="email-id"
-              required
-              class="form_control"
-              placeholder="E-mail"
-            />
-          </fieldset>
+            <input type="email" name="email" id="email-id" required class="form_control" placeholder="E-mail">
 
-          <br />
-          <label for="message-id">Your message:</label>
-          <textarea
-            name="message"
-            id="message-id"
-            cols="30"
-            rows="7"
-            placeholder="Your message here..."
-            class="form_control control--text"
-          ></textarea>
+        </fieldset>
 
-          <button type="submit" class="form_submit">Button</button>
+        <br>
+        <label for="message-id">Your message:</label>
+        <textarea name="message" id="message-id" cols="30" rows="7" placeholder="Your message here..." class="form_control control--text"></textarea>
+
+        <button type="submit" class="form_submit">Button</button>
+        
         </form>
       </section>
     </main>
-    <hr class="separator" />
+    <hr class="separator">
     <footer>
       <address>
-        <br />
+        <br>
         <a href="mailto:it@mail.ru" class="contacts_link">it@mail.ru</a>
-        <br />
-        <br />
+        <br>
+        <br>
         <a href="tel:+79999999999" class="contacts_link">+7 999 999 99 99</a>
       </address>
     </footer>
